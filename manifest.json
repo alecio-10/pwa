@@ -1,0 +1,30 @@
+{
+    "name":"PWA",
+    "short_name":"PWA",
+    "theme_color":"#ccc",
+    "description":"esta es una pwa de ejemplo",
+    "background_color":"#ccc",
+    "display":"standalone",
+    "orientation":"portrait",
+    "scope":"./",
+    "start_url":"./",
+    "icons":[
+        {
+            "src":"./img/image.png",
+            "type":"image/png",
+            "sizes":"512x512"
+        }
+    ],
+    "screenshots":[
+        {
+            "src":"./img/image.png",
+            "type":"image/png",
+            "sizes":"512x512"
+        },
+        {
+            "src":"./img/imagen2.png",
+            "type":"image/png",
+            "sizes":"320x320"
+        }
+    ]
+}

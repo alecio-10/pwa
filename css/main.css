@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: yellow;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+p{
+    column-count: 3;
+    column-rule: 10px solid red;
+}
+img{
+    margin-left: 30px;
+}
+.ani{
+    background-color: aqua;
+    width: 400px;
+    height: 400px;
+     clip-path: circle(40%);
+    transition: all 0.4s ease-in-out;
+}
+.ani:hover{
+        clip-path: circle(100%);
+        background-color: brown;
+    }
